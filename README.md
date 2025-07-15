@@ -27,7 +27,7 @@
 
 **🔧 Инструменты**  
 
-![Tools](https://skillicons.dev/icons?i=git,mysql,docker,linux,nginx,postman&perline=6):cite[6]
+![Tools](https://skillicons.dev/icons?i=git,mysql,docker,linux,nginx,postman&perline=6)
 
 **🚀 Изучаю**  
 
