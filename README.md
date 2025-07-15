@@ -23,7 +23,7 @@
 
 **🌐 Веб-технологии**  
 
-![HTML5](https://skillicons.dev/icons?i=html,css,apache&perline=3)
+![HTML5](https://skillicons.dev/icons?i=html,css,nginx&perline=3)
 
 **🔧 Инструменты**  
 
