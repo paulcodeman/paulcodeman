@@ -1,3 +1,5 @@
+# Pavel — веб-разработка и KolibriOS
+
 <div align="center">
   <!-- Анимированный заголовок с волнами -->
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Приветствую!👋&fontSize=50&fontAlignY=40&animation=twinkling" alt="Header"/>
@@ -58,9 +60,23 @@ _Полный цикл разработки: от прототипа до produc
 <!-- WakaTime статистика -->
 ```mermaid
 pie
-    title Еженедельная активность
+    title Иллюстрация направлений работы
     "Rust" : 35
     "Python" : 25
     "PHP" : 20
     "C++" : 15
     "Другое" : 5
+
+```
+
+Диаграмма выше задана вручную и не является текущей статистикой активности.
+
+### Публичные репозитории
+
+- [KolibriOS Rust SDK](https://github.com/paulcodeman/kolibrios-rust-sdk) и [gccgo SDK](https://github.com/paulcodeman/kolibrios-gccgo-sdk).
+- [SPHINX C--](https://github.com/paulcodeman/cmm) и [приложения C--](https://github.com/paulcodeman/cmm-apps).
+- [KolibriOS Web Emulator](https://github.com/paulcodeman/kolibrios-web-emulator).
+- [Code Experiments](https://github.com/paulcodeman/code-experiments) — архив небольших экспериментов с сохранённой историей.
+
+Это репозиторий профиля GitHub: `README.md` отображается на странице пользователя.
+У проектов разные стадии готовности; требования и ограничения находятся в их README.
