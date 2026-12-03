@@ -73,6 +73,8 @@ pie
 
 ### Публичные репозитории
 
+- [NeuroPack Studio](https://github.com/paulcodeman/neuropack-studio) — сравнение нейросетевого сжатия без потерь с gzip, Brotli и Zstandard.
+- [NeuroFont Studio](https://github.com/paulcodeman/neurofont-studio) — сравнение знаковых полей расстояний (SDF) и контуров Безье для восстановления глифов, с оценкой влияния квантования.
 - [KolibriOS Rust SDK](https://github.com/paulcodeman/kolibrios-rust-sdk) и [gccgo SDK](https://github.com/paulcodeman/kolibrios-gccgo-sdk).
 - [SPHINX C--](https://github.com/paulcodeman/cmm) и [приложения C--](https://github.com/paulcodeman/cmm-apps).
 - [KolibriOS Web Emulator](https://github.com/paulcodeman/kolibrios-web-emulator).
